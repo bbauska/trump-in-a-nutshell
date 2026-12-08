@@ -1,4 +1,6 @@
 # trump-in-a-nutshell
+Does this president believe that WE believe him?
+
 A short list of little hands. In a paragraph. Malignant narcissism. Dunning-Kruger effect of being raised a multi-millionaire surrounded by pure evil.
 
 Dear President Trump, I'm starting to REGRET MY VOTE.
