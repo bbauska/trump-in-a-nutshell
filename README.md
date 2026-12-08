@@ -44,7 +44,7 @@ Now lets break this down;
   17) collusion with China
   18) collusion with Russia
   19) making enemies with closest alies
-  20) torturing people you disagree with
+  20) prosecuting people you disagree with
 
 While Americans across the country struggle with the costs of basic necessities, President Donald Trump is making more money than ever. That isn’t a coincidence. Trump has used the power of the presidency to enrich himself, reward wealthy allies and weaken the safeguards designed to hold his administration accountable.
 
