@@ -1,4 +1,7 @@
-# trump-in-a-nutshell
+# trump-in-a-nutshell (including the republican party, the uber-rich, and the dumbest/most gullible humans alive...MAGA)
+Have the uber-rich in the U.S. ever paid less and taken more in U.S. or even World history?
+Answer: Emphatic NO!
+
 Does this president believe that WE believe him?
 
 A short list of little hands. In a paragraph. Malignant narcissism. Dunning-Kruger effect of being raised a multi-millionaire surrounded by pure evil.
